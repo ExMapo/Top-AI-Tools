@@ -399,6 +399,7 @@ Curated list of top AI Tools.
 | GPT for Sheets and Docs | integrate GPT in your everyday tools | [🔗](https://workspace.google.com/marketplace/app/gpt_for_sheets_and_docs/677318054654) |
 | SummaryTube | Youtube Video Summarizer with AI, extract transcripts & key moments | [🔗](https://summarytube.com/) |
 | Lex | Web based AI writing tool | [🔗](https://lex.page/) |
+| ReMynd | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support | [🔗](https://remyndai.com/) |
 | Codeflash | Ship Blazing-Fast Python Code — Every Time. | [🔗](https://www.codeflash.ai/) 
 | Smart Write & Smart Edit (by Mem) | knowledge-aware AI writer | [🔗](https://get.mem.ai/)|
 | DraftLab | Gmail copilot | [🔗](https://draftlab.ai/)|
